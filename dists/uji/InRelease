@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: uji
+Components: main
+Date: Thu, 31 Dec 2026 09:16:16 +0000
+Label: Tajdidlinux
+Origin: Tajdidlinux
+Suite: uji
+MD5Sum:
+ 3557c77d79fd2582a5933f7cb0051b2b             1184 main/binary-amd64/Packages
+ f79e76abb44ce4827424c870014b970c              762 main/binary-amd64/Packages.gz
+SHA1:
+ 3436c6a880d07d6f43965f04142633327efd7798             1184 main/binary-amd64/Packages
+ da1658d22ef505c536726952b3c13376a709b383              762 main/binary-amd64/Packages.gz
+SHA256:
+ 7cc7872a58ca4a2d7573561b3dc559e0e65cc508cf302c9630f40be29286b7b1             1184 main/binary-amd64/Packages
+ df66d88c3f9054f8f224233b8a7fe9f1b3f5ab791c299363fcf20520a04187e3              762 main/binary-amd64/Packages.gz
+SHA512:
+ f9333385f82bbb2f8fee69369bfcc9f2b9af991bd7efdaebf827b875f7b4f77bdf8238213e4de7b09ce45583543480a849b5b75def37d6d3af6f7630049fe16b             1184 main/binary-amd64/Packages
+ aed12877955e96160ff8f1349b108e2a520b188f3c916289e25d5c7ec69ec1b0f68143543672e0299ba1f9b4de65e686dcfd2cb45cab29a7527d03f96d800622              762 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQT7XpxXydbpmJIfYpV+fnuBwhlFswUCazYdYAAKCRB+fnuBwhlF
+s/55AP9YzAxYgUNyaCvPMw682MO/mT9uPqK/s4lCSEZuyTIqswEA/r8chFK94huv
+MhBWD0A4P2aU2xvwjbmsQgCaIk+Fqw0=
+=Ix5y
+-----END PGP SIGNATURE-----

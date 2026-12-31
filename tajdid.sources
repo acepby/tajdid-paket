@@ -1,0 +1,15 @@
+Types: deb
+URIs: https://repo.tajdidlinux.id
+Suites: uji
+Components: main
+Architectures: amd64
+Signed-By:
+ -----BEGIN PGP PUBLIC KEY BLOCK-----
+ .
+ mDMEazXczhYJKwYBBAHaRw8BAQdAzZra35CDZ1KQOCA0z+Nj9ttAzNUeWaMTILyS
+ gQsqdLO0FlJlcG9zaXRvcmkgVGFqZGlkbGludXiImQQTFgoAQRYhBPtenFfJ1umY
+ kh9ilX5+e4HCGUWzBQJrNdzOAhsDBQkFo5qABQsJCAcCAiICBhUKCQgLAgQWAgMB
+ Ah4HAheAAAoJEH5+e4HCGUWzJ88A+gKfbBiC82zjw+htDYI/Ibyd69z1ysZO1gRQ
+ 6QkBzz4PAP0Q3C3sU58gKZldsYUAXNk2HSJa+nvyNv2Iovc14OzcCw==
+ =eQzx
+ -----END PGP PUBLIC KEY BLOCK-----
